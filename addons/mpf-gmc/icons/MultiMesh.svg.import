@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cg87408c7dhkc"
-path="res://.godot/imported/MultiMesh.svg-311126bf707ed5622a858138f8d8ec9a.ctex"
+path="res://godot/imported/MultiMesh.svg-311126bf707ed5622a858138f8d8ec9a.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://addons/mpf-gmc/icons/MultiMesh.svg"
-dest_files=["res://.godot/imported/MultiMesh.svg-311126bf707ed5622a858138f8d8ec9a.ctex"]
+dest_files=["res://godot/imported/MultiMesh.svg-311126bf707ed5622a858138f8d8ec9a.ctex"]
 
 [params]
 

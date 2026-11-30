@@ -1,0 +1,30 @@
+#config_version=6
+
+switches:
+  s_start_button:
+    number: 12
+    tags: start
+  s_flipper_left:
+    number: 1
+    tags: left_flipper
+  s_flipper_right:
+    number: 2
+    tags: right_flipper
+  s_trough_1:
+    number: 3
+  s_trough_2:
+    number: 4
+  s_trough_3:
+    number: 5
+  s_trough_4:
+    number: 6
+  s_trough_5:
+    number: 7
+  s_trough_6:
+    number: 8
+  s_plunger_lane:
+    number: 9
+  s_shooter_lane:
+    number: 10
+  s_trough_jam:
+    number: 11

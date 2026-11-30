@@ -12,8 +12,10 @@ ball_devices:
     jam_switch: s_trough_jam
     eject_coil: c_trough_eject
     eject_targets: bd_plunger
+    debug: true
   bd_plunger:
-    tags: shooter, ball_add_live
+    tags: shooter, default_source_device
     ball_switches: s_shooter_lane
+    mechanical_eject: true 
     eject_coil: c_auto_plunger
     eject_targets: playfield

@@ -1,11 +1,15 @@
 [gd_scene format=3 uid="uid://cue7igcfe4sv3"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_bfrh1"]
-[ext_resource type="VideoStream" uid="uid://c1ttulu3vki40" path="res://mainuiloop.ogv" id="2_swkdf"]
+[ext_resource type="VideoStream" uid="uid://dd2jy2f1jubib" path="res://mainui.ogv" id="2_r5wao"]
 [ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_lty5b"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="4_lty5b"]
+[ext_resource type="Texture2D" uid="uid://c3sjaqaxwsa7a" path="res://folder.png" id="5_hpes8"]
+[ext_resource type="Texture2D" uid="uid://bj0qceyxdkh0s" path="res://radio.png" id="6_eaepq"]
 
-[node name="Base" type="Control" unique_id=670975104]
+[node name="Base" type="Control" unique_id=827481232]
+custom_minimum_size = Vector2(1920, 1080)
+custom_maximum_size = Vector2(1920, 1080)
 layout_mode = 3
 anchors_preset = 0
 offset_right = 1920.0
@@ -13,31 +17,79 @@ offset_bottom = 1080.0
 script = ExtResource("1_bfrh1")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
-[node name="MPFVideoPlayer" type="VideoStreamPlayer" parent="." unique_id=1884877311]
+[node name="MPFVideoPlayer" type="VideoStreamPlayer" parent="." unique_id=836193187]
 layout_mode = 0
-offset_right = 40.0
-offset_bottom = 40.0
-stream = ExtResource("2_swkdf")
+offset_right = 1920.0
+offset_bottom = 1080.0
+stream = ExtResource("2_r5wao")
 autoplay = true
 loop = true
 script = ExtResource("3_lty5b")
 metadata/_custom_type_script = "uid://bov7mrgxslshq"
 
-[node name="player_score" type="Label" parent="MPFVideoPlayer" unique_id=1830868668]
+[node name="folder" type="Sprite2D" parent="." unique_id=1774049455]
+position = Vector2(1061, 1395)
+scale = Vector2(1.7432113, 1.483408)
+texture = ExtResource("5_hpes8")
+
+[node name="radio" type="Sprite2D" parent="." unique_id=367397594]
+position = Vector2(439, 1009)
+scale = Vector2(0.29260206, 0.25255102)
+texture = ExtResource("6_eaepq")
+
+[node name="player_score" type="Label" parent="." unique_id=1830868668]
+layout_mode = 0
+offset_left = 1013.0
+offset_top = 924.0
+offset_right = 1468.0
+offset_bottom = 1034.0
+theme_override_constants/outline_size = 15
+theme_override_constants/shadow_outline_size = 10
+theme_override_font_sizes/font_size = 80
+text = "123456789"
+script = ExtResource("4_lty5b")
+variable_name = "Score"
+comma_separate = true
+min_digits = 2
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="player_ball" type="Label" parent="." unique_id=2137597482]
 layout_mode = 1
 anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_top = -11.5
-offset_bottom = 11.5
+offset_left = 357.0
+offset_top = 416.0
+offset_right = 357.0
+offset_bottom = 512.0
 grow_horizontal = 2
 grow_vertical = 2
-theme_override_constants/outline_size = 15
-theme_override_constants/shadow_outline_size = 10
-theme_override_font_sizes/font_size = 60
-text = "123456"
+theme_override_constants/outline_size = 11
+theme_override_font_sizes/font_size = 45
+text = "Ball 1"
 script = ExtResource("4_lty5b")
-variable_name = "Score"
-min_digits = 2
+variable_name = "ball"
+template_string = "Ball %s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="player_numer" type="Label" parent="." unique_id=348251557]
+layout_mode = 1
+anchors_preset = 14
+anchor_top = 0.5
+anchor_right = 1.0
+anchor_bottom = 0.5
+offset_left = 598.0
+offset_top = 406.0
+offset_right = 598.0
+offset_bottom = 502.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_constants/outline_size = 11
+theme_override_font_sizes/font_size = 50
+text = "Player 1"
+script = ExtResource("4_lty5b")
+variable_name = "number"
+template_string = "Player %s"
+min_players = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"

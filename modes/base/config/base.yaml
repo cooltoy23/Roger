@@ -11,6 +11,9 @@ mode:
   start_events: ball_started
   stop_events: ball_ending
 
+slide_player:
+  mode_base_started: base
+
 config:
   - ball_saves.yaml
 
