@@ -1,9 +1,11 @@
 [gd_scene format=3 uid="uid://hw2c71r0db3p"]
 
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_gc685"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_tuxrv"]
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_gc685"]
+[ext_resource type="VideoStream" uid="uid://cs6jgjdawquyu" path="res://tilt.ogv" id="2_rgxwi"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_tuxrv"]
+[ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_bvq41"]
 
-[node name="Tilt" type="Control"]
+[node name="Tilt" type="Control" unique_id=1646111553]
 layout_mode = 3
 anchors_preset = 15
 anchor_right = 1.0
@@ -12,13 +14,14 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_gc685")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="ColorRect" type="ColorRect" parent="." unique_id=1973224223]
+visible = false
 layout_mode = 0
 offset_right = 2880.0
 offset_bottom = 864.0
 color = Color(0, 0, 0, 1)
 
-[node name="CenterContainer" type="CenterContainer" parent="."]
+[node name="CenterContainer" type="CenterContainer" parent="." unique_id=957903069]
 layout_mode = 1
 anchors_preset = 8
 anchor_left = 0.5
@@ -32,10 +35,18 @@ offset_bottom = 137.0
 grow_horizontal = 2
 grow_vertical = 2
 
-[node name="MPFVariable - Text" type="Label" parent="CenterContainer"]
+[node name="MPFVideoPlayer" type="VideoStreamPlayer" parent="CenterContainer" unique_id=1954979371]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 2
+stream = ExtResource("2_rgxwi")
+autoplay = true
+script = ExtResource("3_bvq41")
+metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[node name="MPFVariable - Text" type="Label" parent="CenterContainer" unique_id=1504470568]
+custom_minimum_size = Vector2(1920, 1080)
 layout_mode = 2
 theme_override_font_sizes/font_size = 250
-text = "TILT"
 script = ExtResource("2_tuxrv")
 variable_type = 1
 variable_name = "text"

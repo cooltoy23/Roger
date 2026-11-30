@@ -5,15 +5,34 @@
 # pulled in relative to this config/ folder, in the order listed.
 # ------------------------------------------------------------------
 config:
-  - hardware.yaml
-  - machine.yaml
-  - game.yaml
-  - settings.yaml
-  - flippers.yaml
-  - autofire_coils.yaml
+ # - autofire_coils.yaml
   - ball_devices.yaml
-  - playfields.yaml
-  - tilt.yaml
-  - lights.yaml
+  - config_coils.yaml
+  - config_switches.yaml
   - credits.yaml
+ # - flippers.yaml
+  - game.yaml
+  - hardware.yaml
+  - lights.yaml
+  - machine.yaml
   - modes.yaml
+  - playfields.yaml
+  - settings.yaml
+ # - tilt.yaml
+
+modes:
+  - attract
+  - base 
+
+playfields:
+  playfield:
+    default_source_device: bd_trough
+    tags: default  
+
+virtual_platform_start_active_switches:
+  - s_trough_1
+  - s_trough_2
+  - s_trough_3
+  - s_trough_4
+  - s_trough_5
+  - s_trough_6

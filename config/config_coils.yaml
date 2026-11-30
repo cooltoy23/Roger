@@ -1,0 +1,10 @@
+#config_version=6
+
+coils:
+  c_trough_eject:
+    number:
+  c_auto_plunger:
+    number:
+  c_gi_relay:
+    number:
+    default_hold_power: 1.0

@@ -1,17 +1,25 @@
 [gd_scene format=3 uid="uid://cqdyovxuyhob2"]
 
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_524xj"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_6rn1m"]
-[ext_resource type="Script" path="res://addons/mpf-gmc/classes/mpf_conditional_children.gd" id="3_ted12"]
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_524xj"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_6rn1m"]
+[ext_resource type="Texture2D" uid="uid://db4iqoe6gclc" path="res://tooncar.jpg" id="2_ktofo"]
+[ext_resource type="Script" uid="uid://808knhb8e2nn" path="res://addons/mpf-gmc/classes/mpf_conditional_children.gd" id="3_ted12"]
+[ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="5_vubgl"]
 
-[node name="Bonus" type="Control"]
+[node name="Bonus" type="Control" unique_id=2132253353]
 layout_mode = 3
 anchors_preset = 0
 offset_right = 1920.0
-offset_bottom = 720.0
+offset_bottom = 1080.0
 script = ExtResource("1_524xj")
 
-[node name="ColorRect" type="ColorRect" parent="."]
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1028272572]
+position = Vector2(952.5189, 538.6304)
+scale = Vector2(1.758298, 1.7962009)
+texture = ExtResource("2_ktofo")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=972493595]
+visible = false
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
@@ -20,15 +28,17 @@ grow_horizontal = 2
 grow_vertical = 2
 color = Color(0, 0, 0, 1)
 
-[node name="MPFConditionalChildren" type="Control" parent="."]
+[node name="MPFConditionalChildren" type="Control" parent="." unique_id=823469409]
+anchors_preset = 0
 script = ExtResource("3_ted12")
 variable_type = 1
 variable_name = "entry"
 
-[node name="initial" type="Control" parent="MPFConditionalChildren"]
-visible = false
+[node name="initial" type="Control" parent="MPFConditionalChildren" unique_id=1002493351]
+anchors_preset = 0
 
-[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/initial"]
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/initial" unique_id=710977827]
+layout_mode = 0
 offset_top = 253.0
 offset_right = 1920.0
 offset_bottom = 430.0
@@ -39,25 +49,62 @@ script = ExtResource("2_6rn1m")
 variable_name = "ball"
 template_string = "End of Ball %s"
 
-[node name="__default__" type="Control" parent="MPFConditionalChildren"]
-visible = false
+[node name="__default__" type="Control" parent="MPFConditionalChildren" unique_id=175295979]
+anchors_preset = 0
 
-[node name="bonus_entry_name" type="Label" parent="MPFConditionalChildren/__default__"]
-offset_top = 133.0
-offset_right = 1920.0
-offset_bottom = 310.0
+[node name="bonus_entry_name" type="Label" parent="MPFConditionalChildren/__default__" unique_id=1158168049]
+layout_mode = 0
+offset_left = 8.0
+offset_top = 29.0
+offset_right = 1928.0
+offset_bottom = 206.0
+theme_override_fonts/font = ExtResource("5_vubgl")
 theme_override_font_sizes/font_size = 100
-text = "Bonus Name"
+text = "BONUS NAME"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("2_6rn1m")
 variable_type = 1
 variable_name = "text"
 
-[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/__default__"]
-offset_top = 351.0
-offset_right = 1920.0
-offset_bottom = 528.0
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/__default__" unique_id=1466444378]
+layout_mode = 0
+offset_left = 64.0
+offset_top = 418.0
+offset_right = 1984.0
+offset_bottom = 595.0
+theme_override_fonts/font = ExtResource("5_vubgl")
+theme_override_font_sizes/font_size = 100
+text = "BONUS NAME"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("2_6rn1m")
+variable_type = 1
+variable_name = "score"
+comma_separate = true
+
+[node name="subtotal" type="Control" parent="MPFConditionalChildren" unique_id=1050694435]
+anchors_preset = 0
+
+[node name="Label" type="Label" parent="MPFConditionalChildren/subtotal" unique_id=2136190020]
+layout_mode = 0
+offset_left = 106.0
+offset_top = 556.0
+offset_right = 2026.0
+offset_bottom = 733.0
+theme_override_fonts/font = ExtResource("5_vubgl")
+theme_override_font_sizes/font_size = 100
+text = "BONUS SUBTOTAL"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/subtotal" unique_id=1587365130]
+visible = false
+layout_mode = 0
+offset_left = 890.0
+offset_top = 1111.0
+offset_right = 2810.0
+offset_bottom = 1288.0
 theme_override_font_sizes/font_size = 100
 text = "Bonus Name"
 horizontal_alignment = 1
@@ -67,47 +114,28 @@ variable_type = 1
 variable_name = "score"
 comma_separate = true
 
-[node name="subtotal" type="Control" parent="MPFConditionalChildren"]
+[node name="multiplier" type="Control" parent="MPFConditionalChildren" unique_id=966347297]
+anchors_preset = 0
+
+[node name="Label" type="Label" parent="MPFConditionalChildren/multiplier" unique_id=1697739128]
+layout_mode = 0
+offset_left = 61.0
+offset_top = 283.0
+offset_right = 1981.0
+offset_bottom = 460.0
+theme_override_fonts/font = ExtResource("5_vubgl")
+theme_override_font_sizes/font_size = 100
+text = "BONUS MULTIPLIER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/multiplier" unique_id=601715216]
 visible = false
-
-[node name="Label" type="Label" parent="MPFConditionalChildren/subtotal"]
-offset_top = 133.0
-offset_right = 1920.0
-offset_bottom = 310.0
-theme_override_font_sizes/font_size = 100
-text = "Bonus Subtotal"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/subtotal"]
-offset_top = 351.0
-offset_right = 1920.0
-offset_bottom = 528.0
-theme_override_font_sizes/font_size = 100
-text = "Bonus Name"
-horizontal_alignment = 1
-vertical_alignment = 1
-script = ExtResource("2_6rn1m")
-variable_type = 1
-variable_name = "score"
-comma_separate = true
-
-[node name="multiplier" type="Control" parent="MPFConditionalChildren"]
-visible = false
-
-[node name="Label" type="Label" parent="MPFConditionalChildren/multiplier"]
-offset_top = 133.0
-offset_right = 1920.0
-offset_bottom = 310.0
-theme_override_font_sizes/font_size = 100
-text = "Bonus Multiplier"
-horizontal_alignment = 1
-vertical_alignment = 1
-
-[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/multiplier"]
-offset_top = 351.0
-offset_right = 1920.0
-offset_bottom = 528.0
+layout_mode = 0
+offset_left = 914.0
+offset_top = 1335.0
+offset_right = 2834.0
+offset_bottom = 1512.0
 theme_override_font_sizes/font_size = 100
 text = "Bonus Name"
 horizontal_alignment = 1
@@ -117,24 +145,30 @@ variable_type = 1
 variable_name = "score"
 template_string = "%sX"
 
-[node name="total" type="Control" parent="MPFConditionalChildren"]
-visible = false
+[node name="total" type="Control" parent="MPFConditionalChildren" unique_id=1106454452]
+anchors_preset = 0
 
-[node name="Label" type="Label" parent="MPFConditionalChildren/total"]
-offset_top = 133.0
-offset_right = 1920.0
-offset_bottom = 310.0
+[node name="Label" type="Label" parent="MPFConditionalChildren/total" unique_id=1617889056]
+layout_mode = 0
+offset_left = 76.0
+offset_top = 725.0
+offset_right = 1996.0
+offset_bottom = 902.0
+theme_override_fonts/font = ExtResource("5_vubgl")
 theme_override_font_sizes/font_size = 100
-text = "Total Bonus"
+text = "TOTAL BONUS"
 horizontal_alignment = 1
 vertical_alignment = 1
 
-[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/total"]
-offset_top = 351.0
-offset_right = 1920.0
-offset_bottom = 528.0
+[node name="bonus_entry_score" type="Label" parent="MPFConditionalChildren/total" unique_id=658803898]
+layout_mode = 0
+offset_left = 30.0
+offset_top = 144.0
+offset_right = 1950.0
+offset_bottom = 321.0
+theme_override_fonts/font = ExtResource("5_vubgl")
 theme_override_font_sizes/font_size = 100
-text = "Bonus Name"
+text = "BONUS NAME"
 horizontal_alignment = 1
 vertical_alignment = 1
 script = ExtResource("2_6rn1m")

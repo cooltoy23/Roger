@@ -6,10 +6,22 @@
 # (that's MPF-GMC's job, installed separately) — this drives GI and a
 # flasher instead so the machine still visibly "breathes" in attract on
 # hardware alone. Swap in a slide_player once GMC is installed.
+
+mode_settings:
+  selectable_items:
+    - title
+    - credits
+    - title1
+    - title2
+
+  next_item_events: s_flipper_right_active, attract_video_finished
+  previous_item_events: s_flipper_left_active
+
+slide_player:
+  mode_attract_started: attract
+
 mode:
   priority: 2
-  start_events: machine_reset_phase_3, game_ended
-  stop_events: game_starting
 
 # The start button switch carries the built-in "start" tag, so MPF
 # already posts sw_start when it's hit — this line is what actually

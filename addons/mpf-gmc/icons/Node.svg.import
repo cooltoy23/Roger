@@ -3,7 +3,7 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://rjll85rkvyh4"
-path="res://.godot/imported/Node.svg-720cf6781ea63d70756378a1fb48ed79.ctex"
+path="res://godot/imported/Node.svg-720cf6781ea63d70756378a1fb48ed79.ctex"
 metadata={
 "vram_texture": false
 }
@@ -11,7 +11,7 @@ metadata={
 [deps]
 
 source_file="res://addons/mpf-gmc/icons/Node.svg"
-dest_files=["res://.godot/imported/Node.svg-720cf6781ea63d70756378a1fb48ed79.ctex"]
+dest_files=["res://godot/imported/Node.svg-720cf6781ea63d70756378a1fb48ed79.ctex"]
 
 [params]
 

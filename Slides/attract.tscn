@@ -1,21 +1,91 @@
 [gd_scene format=3 uid="uid://bpmrq0j5gqe1a"]
 
-[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_gn7hw"]
-[ext_resource type="VideoStream" uid="uid://br3b64powaaa2" path="res://att.ogv" id="2_vvcpf"]
+[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_nlvwg"]
+[ext_resource type="Script" uid="uid://dpe3dq8axt3g7" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="2_lf7qv"]
+[ext_resource type="VideoStream" uid="uid://kq2kja2st6xj" path="res://office.ogv" id="3_hhnfk"]
 [ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_ktmna"]
+[ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="6_3u3m3"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="7_1vn80"]
+[ext_resource type="VideoStream" uid="uid://5ngwsjlm23ul" path="res://attract1.ogv" id="7_h0ope"]
+[ext_resource type="VideoStream" uid="uid://bpyj5e636iwqg" path="res://toonstreet.ogv" id="7_vr35g"]
+[ext_resource type="VideoStream" uid="uid://bi4ri7y6coc78" path="res://attract2.ogv" id="8_vr35g"]
 
-[node name="Attract" type="Control" unique_id=1441050421]
+[node name="Attract" type="Control" unique_id=1068590569]
 layout_mode = 3
 anchors_preset = 0
-script = ExtResource("1_gn7hw")
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_nlvwg")
 metadata/_custom_type_script = "uid://dru3usokwlhd3"
 
-[node name="MPFVideoPlayer" type="VideoStreamPlayer" parent="." unique_id=730125563]
-layout_mode = 0
+[node name="MPFCarousel" type="Control" parent="." unique_id=1870335743]
+anchors_preset = 0
 offset_right = 40.0
 offset_bottom = 40.0
-stream = ExtResource("2_vvcpf")
+script = ExtResource("2_lf7qv")
+carousel_name = "attract"
+metadata/_custom_type_script = "uid://dpe3dq8axt3g7"
+
+[node name="title" type="VideoStreamPlayer" parent="MPFCarousel" unique_id=1247804743]
+z_index = 1
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+stream = ExtResource("3_hhnfk")
 autoplay = true
-loop = true
 script = ExtResource("3_ktmna")
+events_when_stopped = "attract_video_finished"
 metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[node name="credits" type="VideoStreamPlayer" parent="MPFCarousel" unique_id=1078590685]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1076.0
+stream = ExtResource("7_vr35g")
+autoplay = true
+script = ExtResource("3_ktmna")
+events_when_stopped = "attract_video_finished"
+metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[node name="mpfvariable" type="Label" parent="MPFCarousel/credits" unique_id=357506812]
+layout_mode = 0
+offset_right = 1919.0
+offset_bottom = 1070.0
+theme_override_constants/outline_size = 50
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 180
+text = "Sample Text"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "credits_string"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="title1" type="VideoStreamPlayer" parent="MPFCarousel" unique_id=730125563]
+z_index = 2
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+stream = ExtResource("7_h0ope")
+autoplay = true
+script = ExtResource("3_ktmna")
+events_when_stopped = "attract_video_finished"
+metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[node name="title2" type="VideoStreamPlayer" parent="MPFCarousel" unique_id=1291718192]
+z_index = 2
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+stream = ExtResource("8_vr35g")
+autoplay = true
+script = ExtResource("3_ktmna")
+events_when_stopped = "attract_video_finished"
+metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[connection signal="finished" from="MPFCarousel/title" to="MPFCarousel/title" method="_on_finished"]
+[connection signal="finished" from="MPFCarousel/credits" to="." method="_on_credits_finished"]
+[connection signal="finished" from="MPFCarousel/title1" to="." method="_on_title_1_finished"]

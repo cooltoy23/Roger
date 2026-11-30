@@ -11,7 +11,8 @@ config_version=5
 [application]
 
 config/name="Roger"
-run/main_scene="uid://bpmrq0j5gqe1a"
+run/main_scene="uid://kh2u8q5twygq"
+config/use_hidden_project_data_directory=false
 config/features=PackedStringArray("4.7", "Mobile")
 config/icon="res://icon.svg"
 

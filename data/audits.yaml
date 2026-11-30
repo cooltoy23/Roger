@@ -1,0 +1,32 @@
+events:
+  game_ended: 0
+  game_started: 9
+missing_switches:
+  s_flipper_left: 2
+  s_flipper_right: 2
+  s_plunger_lane: 9
+  s_start_button: 6
+  s_trough_2: 9
+  s_trough_3: 9
+  s_trough_4: 9
+  s_trough_5: 9
+  s_trough_6: 9
+  s_trough_jam: 9
+player:
+  score:
+    average: 0
+    top: []
+    total: 0
+switches:
+  s_flipper_left: 4
+  s_flipper_right: 4
+  s_plunger_lane: 0
+  s_shooter_lane: 8
+  s_start_button: 3
+  s_trough_1: 3
+  s_trough_2: 0
+  s_trough_3: 0
+  s_trough_4: 0
+  s_trough_5: 0
+  s_trough_6: 0
+  s_trough_jam: 0
