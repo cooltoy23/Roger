@@ -1,0 +1,9 @@
+[gd_resource type="AudioStreamRandomizer" format=3 uid="uid://b44a3d5h0njn8"]
+
+[ext_resource type="AudioStream" uid="uid://60eft8e5ealb" path="res://sounds/music/endtitles.ogg" id="1_pwu5h"]
+[ext_resource type="AudioStream" uid="uid://c8d1ihwrt3rfr" path="res://sounds/music/toontownD.ogg" id="2_ijl64"]
+
+[resource]
+streams_count = 2
+stream_0/stream = ExtResource("1_pwu5h")
+stream_1/stream = ExtResource("2_ijl64")
