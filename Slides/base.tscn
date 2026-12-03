@@ -3,9 +3,9 @@
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_bfrh1"]
 [ext_resource type="VideoStream" uid="uid://dd2jy2f1jubib" path="res://mainui.ogv" id="2_r5wao"]
 [ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_lty5b"]
+[ext_resource type="Texture2D" uid="uid://b2bmu6hgjuiir" path="res://overlay.png" id="4_6vrr4"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="4_lty5b"]
-[ext_resource type="Texture2D" uid="uid://c3sjaqaxwsa7a" path="res://folder.png" id="5_hpes8"]
-[ext_resource type="Texture2D" uid="uid://bj0qceyxdkh0s" path="res://radio.png" id="6_eaepq"]
+[ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="5_smx5b"]
 
 [node name="Base" type="Control" unique_id=827481232]
 custom_minimum_size = Vector2(1920, 1080)
@@ -27,28 +27,23 @@ loop = true
 script = ExtResource("3_lty5b")
 metadata/_custom_type_script = "uid://bov7mrgxslshq"
 
-[node name="folder" type="Sprite2D" parent="." unique_id=1774049455]
-position = Vector2(1061, 1395)
-scale = Vector2(1.7432113, 1.483408)
-texture = ExtResource("5_hpes8")
-
-[node name="radio" type="Sprite2D" parent="." unique_id=367397594]
-position = Vector2(439, 1009)
-scale = Vector2(0.29260206, 0.25255102)
-texture = ExtResource("6_eaepq")
+[node name="overlay" type="Sprite2D" parent="." unique_id=851047399]
+position = Vector2(966, 540)
+texture = ExtResource("4_6vrr4")
 
 [node name="player_score" type="Label" parent="." unique_id=1830868668]
 layout_mode = 0
-offset_left = 1013.0
-offset_top = 924.0
-offset_right = 1468.0
-offset_bottom = 1034.0
+offset_left = 927.0
+offset_top = 908.0
+offset_right = 1382.0
+offset_bottom = 1031.0
 theme_override_constants/outline_size = 15
 theme_override_constants/shadow_outline_size = 10
+theme_override_fonts/font = ExtResource("5_smx5b")
 theme_override_font_sizes/font_size = 80
-text = "123456789"
+text = "123,456,789"
 script = ExtResource("4_lty5b")
-variable_name = "Score"
+variable_name = "score"
 comma_separate = true
 min_digits = 2
 metadata/_custom_type_script = "uid://bfvhmv2eirpua"
@@ -66,8 +61,9 @@ offset_bottom = 512.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/outline_size = 11
-theme_override_font_sizes/font_size = 45
-text = "Ball 1"
+theme_override_fonts/font = ExtResource("5_smx5b")
+theme_override_font_sizes/font_size = 40
+text = "BALL 1"
 script = ExtResource("4_lty5b")
 variable_name = "ball"
 template_string = "Ball %s"
@@ -79,15 +75,16 @@ anchors_preset = 14
 anchor_top = 0.5
 anchor_right = 1.0
 anchor_bottom = 0.5
-offset_left = 598.0
-offset_top = 406.0
-offset_right = 598.0
-offset_bottom = 502.0
+offset_left = 580.0
+offset_top = 380.0
+offset_right = 580.0
+offset_bottom = 476.0
 grow_horizontal = 2
 grow_vertical = 2
 theme_override_constants/outline_size = 11
+theme_override_fonts/font = ExtResource("5_smx5b")
 theme_override_font_sizes/font_size = 50
-text = "Player 1"
+text = "PLAYER 1"
 script = ExtResource("4_lty5b")
 variable_name = "number"
 template_string = "Player %s"

@@ -2,10 +2,7 @@
 # ============================================================
 #  Base Mode — Roger
 # ============================================================
-# "base" is a convention, not an MPF built-in name: a low-priority mode
-# that's active for an entire ball, underneath whatever scoring/rule modes
-# you add later. Put always-on-during-play behavior here — general
-# illumination, basic switch sounds, standard scoring, etc.
+
 mode:
   priority: 1
   start_events: ball_started
@@ -14,11 +11,89 @@ mode:
 slide_player:
   mode_base_started: base
 
+sound_player:
+  start_base_music:
+    base_music:
+      action: play
+      bus: music
+  mode_base_stopped:
+    base_music:
+      action: stop
+  show_hurryup_award:
+    carhorn:
+      action: play
+      bus: effects
+
+variable_player:
+  mode_base_started:
+    switches_hit:
+      int: 0
+      action: set
+    ramps_hit:
+      int: 0
+      action: set
+    hurryups_collected:
+      int: 0
+      action: set
+    spinner_spins:
+      int: 0
+      action: set
+  s_left_lane_active:
+    score: 1000
+    switches_hit: 1
+  s_right_lane_active:
+    score: 1000
+    switches_hit: 1
+  s_left_outlane_active:
+    score: 1000
+    switches_hit: 1
+  s_right_outlane_active:
+    score: 1000
+    switches_hit: 1
+  s_180_ramp_active:
+    score: 2000
+    switches_hit: 1
+    ramps_hit: 1
+  s_left_ramp_active:
+    score: 2000
+    switches_hit: 1
+    ramps_hit: 1
+  s_inner_orbit_active:
+    score: 2000
+    switches_hit: 1
+  s_center_ramp_entrance_active:
+    score: 2000
+    switches_hit: 1
+  s_center_ramp_make_active:
+    score: 2000
+    switches_hit: 1
+    ramps_hit: 1
+  s_spinner_active:
+    score: 1000
+    switches_hit: 1
+    spinner_spins: 1
+  s_captive_ball_active:
+    score: 1000
+    switches_hit: 1
+  s_horseshoe_active:
+    score: 1000
+    switches_hit: 1
+
+
 config:
   - ball_saves.yaml
 
-# Example — uncomment once you've defined a GI light (or tag) in a
-# lights: section:
-# light_player:
-#   ball_started:
-#     gi_lights: on
+event_player:
+  mode_base_started{ball == 1}:
+    - start_base_music
+  mode_base_started{ball > 1}:
+    - start_base_music|1s
+  show_hurryup_award:
+    - remove_hurryup_award|2.0s
+
+widget_player:
+  show_hurryup_award:
+    hurryup_collected: {}
+  remove_hurryup_award:
+    hurryup_collected:
+      action: remove

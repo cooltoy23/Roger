@@ -1,32 +1,48 @@
 events:
-  game_ended: 0
-  game_started: 9
+  game_ended: 1
+  game_started: 39
 missing_switches:
-  s_flipper_left: 2
-  s_flipper_right: 2
-  s_plunger_lane: 9
-  s_start_button: 6
-  s_trough_2: 9
-  s_trough_3: 9
-  s_trough_4: 9
-  s_trough_5: 9
-  s_trough_6: 9
-  s_trough_jam: 9
+  s_flipper_left: 1
+  s_flipper_right: 1
+  s_inner_orbit: 1
+  s_plunger_lane: 39
+  s_start_button: 1
+  s_trough_2: 39
+  s_trough_3: 39
+  s_trough_4: 39
+  s_trough_5: 39
+  s_trough_6: 11
+  s_trough_jam: 39
 player:
   score:
-    average: 0
-    top: []
-    total: 0
+    average: 931750
+    top:
+    - 931750
+    total: 1
+shots:
+  hurryup: 38
 switches:
-  s_flipper_left: 4
-  s_flipper_right: 4
+  s_180_ramp: 28
+  s_captive_ball: 31
+  s_center_ramp_entrance: 66
+  s_center_ramp_make: 37
+  s_flipper_left: 5
+  s_flipper_right: 33
+  s_horseshoe: 12
+  s_inner_orbit: 48
+  s_left_lane: 47
+  s_left_outlane: 82
+  s_left_ramp: 48
   s_plunger_lane: 0
-  s_shooter_lane: 8
-  s_start_button: 3
-  s_trough_1: 3
+  s_right_lane: 54
+  s_right_outlane: 38
+  s_shooter_lane: 67
+  s_spinner: 24
+  s_start_button: 10
+  s_trough_1: 21
   s_trough_2: 0
   s_trough_3: 0
   s_trough_4: 0
   s_trough_5: 0
-  s_trough_6: 0
+  s_trough_6: 1
   s_trough_jam: 0

@@ -8,8 +8,8 @@
 modes:
   - attract
   - base
-  # - bonus        # end-of-ball bonus scoring: modes/bonus/config/bonus.yaml
-  # - high_score    # tracks top scores as machine variables: modes/high_score/config/high_score.yaml
+  - bonus        # end-of-ball bonus scoring: modes/bonus/config/bonus.yaml
+  - high_score    # tracks top scores as machine variables: modes/high_score/config/high_score.yaml
   # - service        # MPF's own built-in service/diagnostics menu — wire the
   #                    s_service_* switches first; its menu needs GMC to display.
   # - tilt           # MPF's own built-in tilt handling (mpf.modes.tilt) — no

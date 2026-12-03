@@ -2,18 +2,51 @@
 # ============================================================
 #  Bonus Mode — Roger
 # ============================================================
-# Tallies end-of-ball bonus. This ships with just a flat placeholder
-# award so the mode does something out of the box — replace `bonus_flat`
-# with your own tracked stats (ramps, loops, targets...) using
-# variable_player, same pattern, one entry per stat.
+
 mode:
+  code: mpf.modes.bonus.code.bonus.Bonus
   start_events: ball_ending
-  stop_events: ball_started
-  priority: 5
-  game_mode: false
+  stop_events: bonus_complete
+  priority: 500
+
+mode_settings:
+  display_delay_ms: 4000
+  hurry_up_delay_ms: 500
+  bonus_entries:
+    - entry: total_all
+      text: TOTAL BONUS
+      score: (500 * current_player.switches_hit) + (1000 * current_player.ramps_hit) + (750 * current_player.hurryups_collected) + (250 * current_player.spinner_spins)
+      reset_player_score_entry: false
+      skip_if_zero: false
+
+sound_player:
+  mode_bonus_started:
+    cut:
+      action: play
+      bus: music
+      fade_in: 500ms
+  mode_bonus_stopped:
+    cut:
+      action: stop
+      fade_out: 1s
 
 variable_player:
-  ball_ending:
-    score:
-      int: 1000
-      action: add
+  mode_bonus_started:
+    bonus_switches:
+      int: 500 * current_player.switches_hit
+      action: set
+    bonus_ramps:
+      int: 1000 * current_player.ramps_hit
+      action: set
+    bonus_hurryups:
+      int: 750 * current_player.hurryups_collected
+      action: set
+    bonus_spinner:
+      int: 250 * current_player.spinner_spins
+      action: set
+    bonus_total:
+      int: (500 * current_player.switches_hit) + (1000 * current_player.ramps_hit) + (750 * current_player.hurryups_collected) + (250 * current_player.spinner_spins)
+      action: set
+
+slide_player:
+  mode_bonus_started: bonus

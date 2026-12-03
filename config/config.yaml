@@ -22,7 +22,8 @@ config:
 
 modes:
   - attract
-  - base 
+  - base
+  - hurryup
 
 playfields:
   playfield:

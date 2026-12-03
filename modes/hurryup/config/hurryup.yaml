@@ -1,32 +1,39 @@
 #config_version=6
 
 mode:
-  start_events: start_mode_hurryup
-  stop_events: stop_mode_hurryup
+  start_events: s_left_lane_active
+  stop_events: stop_mode_hurryup, ball_ending
   priority: 300
 
-event_player: 
+event_player:
   timer_hurryup_timer_complete: stop_mode_hurryup
-  hurryup_hit: stop_mode_hurryup
-  timer_hurryup_timer_tick:
-    hurryup_value:
-      current_hurryup:
-      type: int
-      value: 100_000 - device.timers.hurryup_timer.ticks * 2_000
+  hurryup_hit:
+    - stop_mode_hurryup
+    - show_hurryup_award|100ms
 
 shots:
   hurryup:
-    switch: s_left_lane
+    switch: s_left_ramp
+    enable_events: mode_hurryup_started
 
 slide_player:
   mode_hurryup_started: hurryup
 
 timers:
   hurryup_timer:
-    end_value: 70
+    end_value: 130
     start_running: true
-    tick_interval: 200ms
+    tick_interval: 100ms
 
 variable_player:
-  hurrup_hit:
-    score: 100_000 - device.timers.hurryup_timer.ticks * 10_000
+  mode_hurryup_started:
+    current_hurryup:
+      int: 100000
+      action: set
+  timer_hurryup_timer_tick:
+    current_hurryup:
+      int: 100000 - device.timers.hurryup_timer.ticks * 750
+      action: set
+  hurryup_hit:
+    score: 100000 - device.timers.hurryup_timer.ticks * 750
+    hurryups_collected: 1

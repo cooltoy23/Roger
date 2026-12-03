@@ -10,7 +10,7 @@
 # ------------------------------------------------------------------
 ball_saves:
   shoot_again:
-    active_time: 10s
+    active_time: 2s
     hurry_up_time: 3s
     timer_start_events: balldevice_bd_plunger_ejecting_ball
     auto_launch: true

@@ -1,0 +1,8 @@
+#config_version=6
+# ------------------------------------------------------------------
+# Playfield — default_source_device is the ball_device new balls
+# come from when a ball starts. Ball search is a real safety feature,
+# not a nice-to-have: without it, a ball stuck on a ramp or behind a
+# target just sits there forever instead of MPF nudging the playfield
+# (firing enabled coils in sequence) to try to free it.
+# ------------------------------------------------------------------

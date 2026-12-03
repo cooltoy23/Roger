@@ -1,10 +1,8 @@
 [gd_scene format=3 uid="uid://6iuha6r8hlbs"]
 
-[ext_resource type="Script" uid="uid://ujpd25534tqk" path="res://Slides/startup.gd" id="1_cfjlx"]
+[ext_resource type="Script" uid="uid://ujpd25534tqk" path="res://addons/mpf-gmc/slides/startup.gd" id="1_cfjlx"]
+[ext_resource type="Texture2D" uid="uid://b6de05mwnywxs" path="res://Rogerface.png" id="2_5gw02"]
 [ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="2_5v07o"]
-
-[sub_resource type="CompressedTexture2D" id="CompressedTexture2D_qnqmb"]
-load_path = "res://.godot/imported/Rogerface.png-e862ac9826cd41c4d512f6f6d24765fb.ctex"
 
 [node name="MPFSlide" type="Control" unique_id=1889159353]
 layout_mode = 3
@@ -44,8 +42,7 @@ layout_mode = 2
 [node name="TextureRect" type="TextureRect" parent="CenterContainer/VBoxContainer" unique_id=1033482503]
 custom_minimum_size = Vector2(2.08165e-12, 300)
 layout_mode = 2
-texture = SubResource("CompressedTexture2D_qnqmb")
-stretch_mode = 3
+texture = ExtResource("2_5gw02")
 
 [node name="status_main" type="Label" parent="CenterContainer/VBoxContainer" unique_id=1484019675]
 layout_mode = 2

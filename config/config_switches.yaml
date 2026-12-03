@@ -2,29 +2,56 @@
 
 switches:
   s_start_button:
-    number: 12
+    number:
     tags: start
   s_flipper_left:
-    number: 1
+    number:
     tags: left_flipper
   s_flipper_right:
-    number: 2
+    number:
     tags: right_flipper
   s_trough_1:
-    number: 3
+    number:
   s_trough_2:
-    number: 4
+    number:
   s_trough_3:
-    number: 5
+    number:
   s_trough_4:
-    number: 6
+    number:
   s_trough_5:
-    number: 7
+    number:
   s_trough_6:
-    number: 8
+    number:
   s_plunger_lane:
-    number: 9
+    number:
   s_shooter_lane:
-    number: 10
+    number:
   s_trough_jam:
-    number: 11
+    number:
+  s_left_lane:
+    number:
+  s_right_lane:
+    number:
+  s_left_outlane:
+    number:
+  s_right_outlane:
+    number:
+  s_180_ramp:
+    number:
+  s_left_ramp:
+    number:
+  s_inner_orbit:
+    number:
+  s_center_ramp_entrance:
+    number:
+  s_center_ramp_make:
+    number:
+  s_spinner:
+    number:
+  s_captive_ball:
+    number:
+  s_horseshoe:
+    number:
+  
+
+

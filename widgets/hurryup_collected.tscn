@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://dul1t7g3n2htw"]
+
+[ext_resource type="Script" uid="uid://d4ky3s4bg1ouq" path="res://addons/mpf-gmc/classes/mpf_widget.gd" id="1_dilud"]
+[ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="2_32vr2"]
+[ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="3_cticr"]
+
+[node name="hurryup_collected" type="Control" unique_id=1005230607]
+z_index = 10
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+script = ExtResource("1_dilud")
+metadata/_custom_type_script = "uid://d4ky3s4bg1ouq"
+
+[node name="Label" type="Label" parent="." unique_id=197256513]
+layout_mode = 0
+offset_top = 320.0
+offset_right = 1920.0
+offset_bottom = 520.0
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 10
+theme_override_fonts/font = ExtResource("2_32vr2")
+theme_override_font_sizes/font_size = 150
+text = "HURRY UP COLLECTED!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="MPFVariable" type="Label" parent="." unique_id=580322529]
+layout_mode = 0
+offset_top = 520.0
+offset_right = 1920.0
+offset_bottom = 720.0
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 10
+theme_override_fonts/font = ExtResource("2_32vr2")
+theme_override_font_sizes/font_size = 150
+text = "100,000"
+horizontal_alignment = 1
+vertical_alignment = 1
+script = ExtResource("3_cticr")
+variable_name = "current_hurryup"
+comma_separate = true
+template_string = "+%s"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
