@@ -1,5 +1,5 @@
 78098b89c88a74ebe8c20117b8754620
-::res://::1796339510
+::res://::1796342486
 att.ogv::VideoStreamTheora::3637551226271859323::1796160924::0::1::::<><><>0<>0<><>::
 attract1.ogv::VideoStreamTheora::2132906769206717403::1796037631::0::1::::<><><>0<>0<><>::
 attract2.ogv::VideoStreamTheora::3008846582127597785::1796037631::0::1::::<><><>0<>0<><>::
@@ -105,7 +105,7 @@ World2D.svg::CompressedTexture2D::6366771897622387596::1795125322::1795954366::1
 WorldEnvironment.svg::CompressedTexture2D::6369078402448508385::1795125322::1795954366::1::::<><><>0<>0<>ea03b04fc261b7affb0412c7d832c539<>res://godot/imported/WorldEnvironment.svg-3c32414b1a8987910883861b0656b34e.ctex::
 ::res://addons/mpf-gmc/images/::1795954366
 logo_mpf.png::CompressedTexture2D::8184003108328336081::1795125322::1795954366::1::::<><><>0<>0<>9d4e80c47eb50a9a3f871a8d0126173f<>res://godot/imported/logo_mpf.png-b44ee92a29427e0a82b3a6c15873a387.ctex::
-::res://addons/mpf-gmc/resources/::1796339959
+::res://addons/mpf-gmc/resources/::1796341183
 dmd_dots.gdshader::Shader::7874983165986085414::1795125322::0::1::::<><><>0<>0<><>::
 dmd_overlay.gd::GDScript::1319471577446928111::1795125322::0::1::::<>ColorRect<><>0<>0<><>::
 dmd_overlay.tscn::PackedScene::1977401507428541782::1795125322::0::1::::<><><>0<>0<><>::res://addons/mpf-gmc/resources/dmd_dots.gdshader<>res://addons/mpf-gmc/resources/dmd_overlay.gd
@@ -113,7 +113,7 @@ pixelate.gdshader::Shader::640842230266198183::1795125322::0::1::::<><><>0<>0<><
 rgb_shift_grb.gdshader::Shader::8710561746651813575::1795125323::0::1::::<><><>0<>0<><>::
 rgb_shift_rbg.gdshader::Shader::8106696794872442011::1795125323::0::1::::<><><>0<>0<><>::
 textinput_highlight.gdshader::Shader::4837136285356606916::1795125323::0::1::::<><><>0<>0<><>::
-textinput_highlight_material.tres::ShaderMaterial::7140012655953725815::1796339959::0::1::::<><><>0<>0<><>::
+textinput_highlight_material.tres::ShaderMaterial::7140012655953725815::1796341183::0::1::::<><><>0<>0<><>::
 virtual_dmd.gdshader::Shader::1924724335581368068::1795125323::0::1::::<><><>0<>0<><>::
 ::res://addons/mpf-gmc/scripts/::1796161198
 bcp_parse.gd::GDScript::3614681432842694485::1795125323::0::1::::<>RefCounted<><>0<>0<><>::
@@ -181,11 +181,11 @@ neuron.yaml::TextFile::-1::1795127137::0::1::::<><><>0<>0<><>::
 ::res://config/io_boards/::1795127137
 3208.yaml::TextFile::-1::1795127137::0::1::::<><><>0<>0<><>::
 cabinet.yaml::TextFile::-1::1795127137::0::1::::<><><>0<>0<><>::
-::res://data/::1796340475
-audits.yaml::TextFile::-1::1796339887::0::1::::<><><>0<>0<><>::
-high_scores.yaml::TextFile::-1::1796339886::0::1::::<><><>0<>0<><>::
-machine_vars.yaml::TextFile::-1::1796340475::0::1::::<><><>0<>0<><>::
-::res://logs/::1796340473
+::res://data/::1796343863
+audits.yaml::TextFile::-1::1796343557::0::1::::<><><>0<>0<><>::
+high_scores.yaml::TextFile::-1::1796341714::0::1::::<><><>0<>0<><>::
+machine_vars.yaml::TextFile::-1::1796343863::0::1::::<><><>0<>0<><>::
+::res://logs/::1796343862
 2026-11-12-10-00-34-mpf-DESKTOP-OE4SOJ0.log::TextFile::-1::1795005736::0::1::::<><><>0<>0<><>::
 2026-12-03-13-31-37-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796326338::0::1::::<><><>0<>0<><>::
 2026-12-03-13-36-13-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796326625::0::1::::<><><>0<>0<><>::
@@ -241,7 +241,15 @@ machine_vars.yaml::TextFile::-1::1796340475::0::1::::<><><>0<>0<><>::
 2026-12-03-17-07-36-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796339329::0::1::::<><><>0<>0<><>::
 2026-12-03-17-14-51-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796339895::0::1::::<><><>0<>0<><>::
 2026-12-03-17-26-58-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796340419::0::1::::<><><>0<>0<><>::
-2026-12-03-17-27-53-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796340474::0::1::::<><><>0<>0<><>::
+2026-12-03-17-27-53-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796340551::0::1::::<><><>0<>0<><>::
+2026-12-03-17-34-14-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796340917::0::1::::<><><>0<>0<><>::
+2026-12-03-17-45-18-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796341718::0::1::::<><><>0<>0<><>::
+2026-12-03-17-56-19-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796342250::0::1::::<><><>0<>0<><>::
+2026-12-03-18-01-30-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796342593::0::1::::<><><>0<>0<><>::
+2026-12-03-18-05-16-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796342811::0::1::::<><><>0<>0<><>::
+2026-12-03-18-14-13-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796343307::0::1::::<><><>0<>0<><>::
+2026-12-03-18-18-15-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796343568::0::1::::<><><>0<>0<><>::
+2026-12-03-18-24-22-mpf-WIN-EG0BPN8AB2P.log::TextFile::-1::1796343863::0::1::::<><><>0<>0<><>::
 ::res://modes/::1796326533
 ::res://modes/attract/::1795005736
 ::res://modes/attract/config/::1795353658
@@ -249,20 +257,21 @@ attract.yaml::TextFile::-1::1796042747::0::1::::<><><>0<>0<><>::
 ::res://modes/base/::1795005736
 ::res://modes/base/config/::1796327203
 ball_saves.yaml::TextFile::-1::1796336069::0::1::::<><><>0<>0<><>::
-base.yaml::TextFile::-1::1796340410::0::1::::<><><>0<>0<><>::
+base.yaml::TextFile::-1::1796341481::0::1::::<><><>0<>0<><>::
 ::res://modes/bonus/::1795127079
 ::res://modes/bonus/config/::1795127079
-bonus.yaml::TextFile::-1::1796340349::0::1::::<><><>0<>0<><>::
+bonus.yaml::TextFile::-1::1796343853::0::1::::<><><>0<>0<><>::
 ::res://modes/high_score/::1795127079
 ::res://modes/high_score/config/::1795127079
 high_score.yaml::TextFile::-1::1796336335::0::1::::<><><>0<>0<><>::
 ::res://modes/hurryup/::1796159259
 ::res://modes/hurryup/config/::1796159259
 hurryup.yaml::TextFile::-1::1796339246::0::1::::<><><>0<>0<><>::
-::res://slides/::1796339959
+::res://slides/::1796343498
 attract.tscn::PackedScene::3465087961250520804::1796328638::0::1::::<><><>0<>0<><>::uid://dru3usokwlhd3::::res://addons/mpf-gmc/classes/mpf_slide.gd<>uid://dpe3dq8axt3g7::::res://addons/mpf-gmc/classes/mpf_carousel.gd<>uid://kq2kja2st6xj::::res://office.ogv<>uid://bov7mrgxslshq::::res://addons/mpf-gmc/classes/mpf_video_player.gd<>uid://pvwwuk367p0p::::res://BlitzCondensed W03 Xbold.ttf<>uid://bfvhmv2eirpua::::res://addons/mpf-gmc/classes/mpf_variable.gd<>uid://5ngwsjlm23ul::::res://attract1.ogv<>uid://bpyj5e636iwqg::::res://toonstreet.ogv<>uid://bi4ri7y6coc78::::res://attract2.ogv
 base.tscn::PackedScene::6186833299746248438::1796331243::0::1::::<><><>0<>0<><>::uid://dru3usokwlhd3::::res://addons/mpf-gmc/classes/mpf_slide.gd<>uid://dd2jy2f1jubib::::res://mainui.ogv<>uid://bov7mrgxslshq::::res://addons/mpf-gmc/classes/mpf_video_player.gd<>uid://b2bmu6hgjuiir::::res://overlay.png<>uid://bfvhmv2eirpua::::res://addons/mpf-gmc/classes/mpf_variable.gd<>uid://pvwwuk367p0p::::res://BlitzCondensed W03 Xbold.ttf
-bonus.tscn::PackedScene::5903539347259889773::1796339959::0::1::::<><><>0<>0<><>::uid://dru3usokwlhd3::::res://addons/mpf-gmc/classes/mpf_slide.gd<>uid://bfvhmv2eirpua::::res://addons/mpf-gmc/classes/mpf_variable.gd<>uid://db4iqoe6gclc::::res://tooncar.jpg<>uid://pvwwuk367p0p::::res://BlitzCondensed W03 Xbold.ttf
+bonus.gd::GDScript::3784181046354924534::1796343498::0::1::::<>MPFSlide<><>0<>0<><>::
+bonus.tscn::PackedScene::5903539347259889773::1796342416::0::1::::<><><>0<>0<><>::uid://bt6c550w5j7nu::::res://slides/bonus.gd<>uid://bfvhmv2eirpua::::res://addons/mpf-gmc/classes/mpf_variable.gd<>uid://db4iqoe6gclc::::res://tooncar.jpg<>uid://pvwwuk367p0p::::res://BlitzCondensed W03 Xbold.ttf
 high_score.tscn::PackedScene::1225728259132614874::1796038514::0::1::::<><><>0<>0<><>::uid://dru3usokwlhd3::::res://addons/mpf-gmc/classes/mpf_slide.gd<>uid://btfn6s6a0a7rg::::res://addons/mpf-gmc/classes/mpf_text_input.gd<>uid://dvjllv5rdk4uw::::res://jesschair.png<>uid://bfvhmv2eirpua::::res://addons/mpf-gmc/classes/mpf_variable.gd<>uid://pvwwuk367p0p::::res://BlitzCondensed W03 Xbold.ttf
 high_score_award.tscn::PackedScene::3371996991917098597::1796039009::0::1::::<><><>0<>0<><>::uid://dru3usokwlhd3::::res://addons/mpf-gmc/classes/mpf_slide.gd<>uid://ut13rik86tq1::::res://toontownbackground.jpg<>uid://bfvhmv2eirpua::::res://addons/mpf-gmc/classes/mpf_variable.gd<>uid://pvwwuk367p0p::::res://BlitzCondensed W03 Xbold.ttf
 hurryup.tscn::PackedScene::7480253971604575168::1796333216::0::1::::<><><>0<>0<><>::uid://dru3usokwlhd3::::res://addons/mpf-gmc/classes/mpf_slide.gd<>uid://bqwoudiwidwti::::res://bennypov.ogv<>uid://bov7mrgxslshq::::res://addons/mpf-gmc/classes/mpf_video_player.gd<>uid://pvwwuk367p0p::::res://BlitzCondensed W03 Xbold.ttf<>uid://bfvhmv2eirpua::::res://addons/mpf-gmc/classes/mpf_variable.gd
@@ -274,10 +283,12 @@ tilt.tscn::PackedScene::538382868166096147::1796038854::0::1::::<><><>0<>0<><>::
 window.tscn::PackedScene::718015914718305884::1795125064::0::1::::<><><>0<>0<><>::res://addons/mpf-gmc/classes/mpf_window.gd<>res://addons/mpf-gmc/resources/virtual_dmd.gdshader<>res://addons/mpf-gmc/classes/mpf_display.gd<>uid://belkug6sa4arr::::res://addons/mpf-gmc/slides/startup.tscn<>res://addons/mpf-gmc/resources/dmd_dots.gdshader<>res://addons/mpf-gmc/resources/pixelate.gdshader
 ::res://sounds/::1796333000
 base_music.tres::AudioStreamRandomizer::4481814310559271895::1796325576::0::1::::<><><>0<>0<><>::uid://60eft8e5ealb::::res://sounds/music/endtitles.ogg<>uid://c8d1ihwrt3rfr::::res://sounds/music/toontownD.ogg
-::res://sounds/effects/::1796333056
+::res://sounds/effects/::1796343722
+bellding.wav::AudioStreamWAV::4498129685668397208::1796343714::1796343864::1::::<><><>0<>0<>5bef76c2c9d68c44ae02f2f5c8a40baa<>res://godot/imported/bellding.wav-1d52de5d28caf67611bc2ddc88494bca.sample::
 carhorn.mp3::AudioStreamMP3::7787153320868227873::1796333041::1796333056::1::::<><><>0<>0<>6986c3041d4b79a7c7236de85291d6c9<>res://godot/imported/carhorn.mp3-fc68aa2b26d6626c75d919a60a7b3087.mp3str::
-::res://sounds/music/::1796340041
-cut.mp3::AudioStreamMP3::7205039219857539696::1796340030::1796340476::1::::<><><>0<>0<>e23db986ee8e73b965a04514af2a736c<>res://godot/imported/cut.mp3-5426c0adb428025ba78745b8bb6cfd8f.mp3str::
+clicktick.wav::AudioStreamWAV::8013967015221117817::1796343035::1796343073::1::::<><><>0<>0<>cfeb370a380a74830cdb29d8644531ad<>res://godot/imported/clicktick.wav-40b2d0654766d9f7fd97c851e2069594.sample::
+::res://sounds/music/::1796340847
+cut.mp3::AudioStreamMP3::7205039219857539696::1796340030::1796340847::1::::<><><>0<>0<>856a9efb0a21d5ece609ff0165fcf605<>res://godot/imported/cut.mp3-5426c0adb428025ba78745b8bb6cfd8f.mp3str::
 endtitles.ogg::AudioStreamOggVorbis::2227716442715276471::1796324976::1796324977::1::::<><><>0<>0<>9332b2203891720aadd30dc8a4ab377e<>res://godot/imported/endtitles.ogg-fc323d39e643591744990cef9b29abac.oggvorbisstr::
 maintitle.mp3::AudioStreamMP3::5395956751027259859::1796336550::1796336566::1::::<><><>0<>0<>f9a5fe2f3b18c714e7c004fcab719b33<>res://godot/imported/maintitle.mp3-137a6c73dafd71b0a84c00dc1a8b0e12.mp3str::
 opening_fanfare.mp3::AudioStreamMP3::1274174467239473032::1796161198::1796161198::1::::<><><>0<>0<>3fcb8714aa342ab49e6c5169d96b51c4<>res://godot/imported/opening_fanfare.mp3-ea38cd77d652b13dfe66ebca83edd08e.mp3str::

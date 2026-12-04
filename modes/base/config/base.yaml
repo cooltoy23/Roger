@@ -64,13 +64,13 @@ variable_player:
   s_center_ramp_entrance_active:
     score: 2000
     switches_hit: 1
+    ramps_hit: 1
   s_center_ramp_make_active:
     score: 2000
     switches_hit: 1
     ramps_hit: 1
   s_spinner_active:
     score: 1000
-    switches_hit: 1
     spinner_spins: 1
   s_captive_ball_active:
     score: 1000
@@ -78,7 +78,6 @@ variable_player:
   s_horseshoe_active:
     score: 1000
     switches_hit: 1
-
 
 config:
   - ball_saves.yaml

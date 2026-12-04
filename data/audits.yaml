@@ -1,45 +1,49 @@
 events:
-  game_ended: 1
-  game_started: 39
+  game_ended: 2
+  game_started: 48
 missing_switches:
-  s_flipper_left: 1
-  s_flipper_right: 1
+  s_180_ramp: 2
+  s_flipper_left: 7
+  s_flipper_right: 7
+  s_horseshoe: 1
   s_inner_orbit: 1
-  s_plunger_lane: 39
-  s_start_button: 1
-  s_trough_2: 39
-  s_trough_3: 39
-  s_trough_4: 39
-  s_trough_5: 39
-  s_trough_6: 11
-  s_trough_jam: 39
+  s_plunger_lane: 48
+  s_right_lane: 1
+  s_start_button: 7
+  s_trough_2: 48
+  s_trough_3: 48
+  s_trough_4: 48
+  s_trough_5: 48
+  s_trough_6: 20
+  s_trough_jam: 48
 player:
   score:
-    average: 931750
+    average: 702000
     top:
     - 931750
-    total: 1
+    - 472250
+    total: 2
 shots:
-  hurryup: 38
+  hurryup: 52
 switches:
-  s_180_ramp: 28
-  s_captive_ball: 31
-  s_center_ramp_entrance: 66
-  s_center_ramp_make: 37
-  s_flipper_left: 5
-  s_flipper_right: 33
-  s_horseshoe: 12
-  s_inner_orbit: 48
-  s_left_lane: 47
-  s_left_outlane: 82
-  s_left_ramp: 48
+  s_180_ramp: 38
+  s_captive_ball: 56
+  s_center_ramp_entrance: 91
+  s_center_ramp_make: 62
+  s_flipper_left: 13
+  s_flipper_right: 69
+  s_horseshoe: 15
+  s_inner_orbit: 69
+  s_left_lane: 81
+  s_left_outlane: 119
+  s_left_ramp: 63
   s_plunger_lane: 0
-  s_right_lane: 54
-  s_right_outlane: 38
-  s_shooter_lane: 67
-  s_spinner: 24
-  s_start_button: 10
-  s_trough_1: 21
+  s_right_lane: 83
+  s_right_outlane: 59
+  s_shooter_lane: 96
+  s_spinner: 101
+  s_start_button: 14
+  s_trough_1: 34
   s_trough_2: 0
   s_trough_3: 0
   s_trough_4: 0

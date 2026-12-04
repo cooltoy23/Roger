@@ -1,6 +1,6 @@
 [gd_scene format=3 uid="uid://cqdyovxuyhob2"]
 
-[ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_524xj"]
+[ext_resource type="Script" uid="uid://bt6c550w5j7nu" path="res://slides/bonus.gd" id="1_fyms0"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_6rn1m"]
 [ext_resource type="Texture2D" uid="uid://db4iqoe6gclc" path="res://tooncar.jpg" id="2_ktofo"]
 [ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="5_vubgl"]
@@ -10,12 +10,18 @@ layout_mode = 3
 anchors_preset = 0
 offset_right = 1920.0
 offset_bottom = 1080.0
-script = ExtResource("1_524xj")
+script = ExtResource("1_fyms0")
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=57780012]
-position = Vector2(952.5189, 538.6304)
-scale = Vector2(1.7852906, 1.8105011)
+[node name="Sprite2D" type="TextureRect" parent="." unique_id=12833855]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_left = -12.999998
+offset_top = -6.0
+offset_right = 1907.0
+offset_bottom = 1074.0
+scale = Vector2(1.010751, 1.0174148)
 texture = ExtResource("2_ktofo")
+expand_mode = 1
 
 [node name="Header" type="Label" parent="." unique_id=161031455]
 layout_mode = 0

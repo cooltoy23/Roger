@@ -10,7 +10,7 @@ mode:
   priority: 500
 
 mode_settings:
-  display_delay_ms: 4000
+  display_delay_ms: 4800
   hurry_up_delay_ms: 500
   bonus_entries:
     - entry: total_all
@@ -25,6 +25,7 @@ sound_player:
       action: play
       bus: music
       fade_in: 500ms
+      volume: 6
   mode_bonus_stopped:
     cut:
       action: stop
