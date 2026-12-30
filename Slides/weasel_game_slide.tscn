@@ -1,0 +1,178 @@
+[gd_scene format=3 uid="uid://b6i61mqj1770m"]
+
+[ext_resource type="Script" uid="uid://cdpcloc68m3c6" path="res://slides/weasel_game_slide.gd" id="1_11nv1"]
+[ext_resource type="Texture2D" uid="uid://n7bf2ug8sx75" path="res://images/backdrop.png" id="2_f45iq"]
+[ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_stkq7"]
+[ext_resource type="Texture2D" uid="uid://uhts457w20mx" path="res://slides/mallet.png" id="4_f45iq"]
+[ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="5_stkq7"]
+
+[node name="MPFSlide" type="Control" unique_id=1577189981]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_11nv1")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=693904275]
+position = Vector2(960, 540)
+texture = ExtResource("2_f45iq")
+
+[node name="MPFVideoPlayer" type="VideoStreamPlayer" parent="." unique_id=1651096625]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+expand = true
+script = ExtResource("3_stkq7")
+metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[node name="MPFVideoPlayer2" type="VideoStreamPlayer" parent="." unique_id=1049181751]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+expand = true
+script = ExtResource("3_stkq7")
+metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[node name="ControlOverlay" type="Control" parent="." unique_id=1926637545]
+anchors_preset = 0
+offset_top = 900.0
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="LeftControl" type="Control" parent="ControlOverlay" unique_id=1582302401]
+anchors_preset = 0
+offset_left = 120.0
+offset_right = 560.0
+offset_bottom = 180.0
+
+[node name="LeftLabel" type="Label" parent="ControlOverlay/LeftControl" unique_id=914867533]
+layout_mode = 0
+offset_right = 440.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0.92, 0.25, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("5_stkq7")
+theme_override_font_sizes/font_size = 48
+text = "LEFT FLIPPER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="LeftArrowOutline" type="Polygon2D" parent="ControlOverlay/LeftControl" unique_id=919489844]
+position = Vector2(220, 110)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(-115, 0, -35, -44, -35, -22, 108, -22, 108, 22, -35, 22, -35, 44)
+
+[node name="LeftArrow" type="Polygon2D" parent="ControlOverlay/LeftControl" unique_id=1187523508]
+position = Vector2(220, 110)
+color = Color(1, 0.92, 0.25, 1)
+polygon = PackedVector2Array(-100, 0, -42, -32, -42, -14, 100, -14, 100, 14, -42, 14, -42, 32)
+
+[node name="WackLabel" type="Label" parent="ControlOverlay" unique_id=165444058]
+layout_mode = 0
+offset_left = 740.0
+offset_top = 15.0
+offset_right = 1180.0
+offset_bottom = 165.0
+theme_override_colors/font_color = Color(1, 0.25, 0.2, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 16
+theme_override_fonts/font = ExtResource("5_stkq7")
+theme_override_font_sizes/font_size = 86
+text = "WACK!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RightControl" type="Control" parent="ControlOverlay" unique_id=589634503]
+anchors_preset = 0
+offset_left = 1360.0
+offset_right = 1800.0
+offset_bottom = 180.0
+
+[node name="RightLabel" type="Label" parent="ControlOverlay/RightControl" unique_id=2074280493]
+layout_mode = 0
+offset_right = 440.0
+offset_bottom = 65.0
+theme_override_colors/font_color = Color(1, 0.92, 0.25, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 12
+theme_override_fonts/font = ExtResource("5_stkq7")
+theme_override_font_sizes/font_size = 48
+text = "RIGHT FLIPPER"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="RightArrowOutline" type="Polygon2D" parent="ControlOverlay/RightControl" unique_id=617422699]
+position = Vector2(220, 110)
+color = Color(0, 0, 0, 1)
+polygon = PackedVector2Array(115, 0, 35, -44, 35, -22, -108, -22, -108, 22, 35, 22, 35, 44)
+
+[node name="RightArrow" type="Polygon2D" parent="ControlOverlay/RightControl" unique_id=962357060]
+position = Vector2(220, 110)
+color = Color(1, 0.92, 0.25, 1)
+polygon = PackedVector2Array(100, 0, 42, -32, 42, -14, -100, -14, -100, 14, 42, 14, 42, 32)
+
+[node name="BonusLabel" type="Label" parent="." unique_id=1052584569]
+visible = false
+layout_mode = 0
+offset_left = 346.0
+offset_top = 624.0
+offset_right = 1703.0
+offset_bottom = 856.0
+theme_override_colors/font_color = Color(1, 1, 0, 1)
+theme_override_constants/shadow_offset_y = 20
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("5_stkq7")
+theme_override_font_sizes/font_size = 150
+text = "COMPLETION BONUS!"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Mallet" type="Node2D" parent="." unique_id=356133018]
+position = Vector2(728, 956)
+
+[node name="Sprite2D" type="Sprite2D" parent="Mallet" unique_id=1897758935]
+texture = ExtResource("4_f45iq")
+
+[node name="HitCounterLabel" type="Label" parent="." unique_id=1941669051]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 36.0
+offset_right = 409.0
+offset_bottom = 108.0
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 20
+theme_override_fonts/font = ExtResource("5_stkq7")
+theme_override_font_sizes/font_size = 52
+text = "WEASELS: 0 / 8"
+
+[node name="TimerLabel" type="Label" parent="." unique_id=191678093]
+layout_mode = 0
+offset_left = 1480.0
+offset_top = 36.0
+offset_right = 1872.0
+offset_bottom = 115.0
+theme_override_colors/font_color = Color(1, 0.92, 0.25, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("5_stkq7")
+theme_override_font_sizes/font_size = 64
+text = "TIME: 20"
+horizontal_alignment = 2
+
+[node name="MissLabel" type="Label" parent="." unique_id=1637695781]
+layout_mode = 0
+offset_left = 48.0
+offset_top = 105.0
+offset_right = 450.0
+offset_bottom = 180.0
+theme_override_colors/font_color = Color(1, 0.35, 0.35, 1)
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 20
+theme_override_fonts/font = ExtResource("5_stkq7")
+theme_override_font_sizes/font_size = 52
+text = "MISSES: 0 / 3"

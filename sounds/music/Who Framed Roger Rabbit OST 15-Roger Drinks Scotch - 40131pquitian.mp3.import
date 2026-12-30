@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://e4gvbytcupn6"
+path="res://godot/imported/Who Framed Roger Rabbit OST 15-Roger Drinks Scotch - 40131pquitian.mp3-4e21ce5e2a05731099875253d8d816d6.mp3str"
+
+[deps]
+
+source_file="res://sounds/music/Who Framed Roger Rabbit OST 15-Roger Drinks Scotch - 40131pquitian.mp3"
+dest_files=["res://godot/imported/Who Framed Roger Rabbit OST 15-Roger Drinks Scotch - 40131pquitian.mp3-4e21ce5e2a05731099875253d8d816d6.mp3str"]
+
+[params]
+
+loop=false
+loop_offset=0
+bpm=0
+beat_count=0
+bar_beats=4

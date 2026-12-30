@@ -7,30 +7,50 @@
 # flasher instead so the machine still visibly "breathes" in attract on
 # hardware alone. Swap in a slide_player once GMC is installed.
 
+#config_version=6
+
 mode_settings:
   selectable_items:
     - title
     - credits
     - title1
     - title2
+    - high_scores
 
-  next_item_events: s_flipper_right_active, attract_video_finished
+  next_item_events: s_flipper_right_active, attract_video_finished, timer_high_score_timer_complete
   previous_item_events: s_flipper_left_active
 
 slide_player:
   mode_attract_started: attract
 
+timers:
+  high_score_timer:
+    start_value: 0
+    end_value: 8
+    direction: up
+    tick_interval: 1s
+    control_events:
+      - event: carousel_item_highlighted{carousel=="attract" and item=="high_scores"}
+        action: restart
+      - event: carousel_item_highlighted{carousel=="attract" and item!="high_scores"}
+        action: stop
+
+sound_player:
+  carousel_item_highlighted{carousel=="attract" and item=="high_scores"}:
+    pattycake:
+      action: play
+      bus: music
+  carousel_item_highlighted{carousel=="attract" and item!="high_scores"}:
+    pattycake:
+      action: stop
+      bus: music
+  mode_attract_will_stop:
+    pattycake:
+      action: stop
+      bus: music
+
 mode:
   priority: 2
 
-# The start button switch carries the built-in "start" tag, so MPF
-# already posts sw_start when it's hit — this line is what actually
-# kicks off a game.
 event_player:
   sw_start: request_to_start_game
-
-# Example — uncomment once you've defined a GI light (or tag) in a
-# lights: section:
-# light_player:
-#   mode_attract_started:
-#     gi_lights: on

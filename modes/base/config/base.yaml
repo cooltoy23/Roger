@@ -10,6 +10,33 @@ mode:
 
 slide_player:
   mode_base_started: base
+  ball_ending{current_player.ball == 3}:
+    thatsallfolks:
+      priority: 600
+  start_bonus_after_video:
+    thatsallfolks:
+      action: remove
+
+timers:
+  spinner_idle_timer:
+    start_value: 0
+    end_value: 1
+    tick_interval: 0.4s
+    control_events:
+      - action: restart
+        event: s_spinner_active
+      - action: stop
+        event: timer_spinner_idle_timer_complete
+  spinner_hold_sim:
+    start_value: 0
+    end_value: 1
+    tick_interval: 0.08s
+    restart_on_complete: true
+    control_events:
+      - action: start
+        event: s_spinner_active
+      - action: stop
+        event: s_spinner_inactive
 
 sound_player:
   start_base_music:
@@ -23,6 +50,16 @@ sound_player:
     carhorn:
       action: play
       bus: effects
+  s_spinner_active:
+    pleasetick:
+      action: play
+      bus: effects
+      volume: 
+  timer_spinner_idle_timer_complete:
+    please:
+      action: play
+      bus: effects
+      volume: 
 
 variable_player:
   mode_base_started:
@@ -89,6 +126,8 @@ event_player:
     - start_base_music|1s
   show_hurryup_award:
     - remove_hurryup_award|2.0s
+  timer_spinner_hold_sim_tick:
+    - s_spinner_active
 
 widget_player:
   show_hurryup_award:

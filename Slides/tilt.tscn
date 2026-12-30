@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://hw2c71r0db3p"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_gc685"]
-[ext_resource type="VideoStream" uid="uid://cs6jgjdawquyu" path="res://tilt.ogv" id="2_rgxwi"]
+[ext_resource type="VideoStream" uid="uid://cs6jgjdawquyu" path="res://videos/tilt.ogv" id="2_rgxwi"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_tuxrv"]
 [ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_bvq41"]
 

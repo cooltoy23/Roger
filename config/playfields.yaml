@@ -11,4 +11,4 @@ playfields:
     tags: default
     enable_ball_search: settings.ball_search_enabled
     ball_search_timeout: 12s
-    default_source_device: bd_plunger
+    default_source_device: bd_trough

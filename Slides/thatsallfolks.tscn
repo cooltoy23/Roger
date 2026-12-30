@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://c40h40h8jq8c2"]
+
+[ext_resource type="Script" uid="uid://c13sntjd7dqtl" path="res://slides/thatsallfolks.gd" id="1_tqwsj"]
+[ext_resource type="VideoStream" uid="uid://bnq0padwhagld" path="res://videos/thatsallfolks.ogv" id="2_pv8gt"]
+[ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_7ecaw"]
+
+[node name="MPFSlide" type="Control" unique_id=191024421]
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+script = ExtResource("1_tqwsj")
+metadata/_custom_type_script = "uid://dru3usokwlhd3"
+
+[node name="MPFVideoPlayer" type="VideoStreamPlayer" parent="." unique_id=667970058]
+layout_mode = 0
+offset_right = 40.0
+offset_bottom = 40.0
+stream = ExtResource("2_pv8gt")
+autoplay = true
+script = ExtResource("3_7ecaw")
+metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[connection signal="finished" from="MPFVideoPlayer" to="." method="_on_mpf_video_player_finished"]

@@ -1,6 +1,7 @@
 #config_version=6
 
 high_score:
+  award_slide_display_time: 6s
   categories:
     score:
       - GRAND CHAMPION
@@ -8,3 +9,39 @@ high_score:
       - HIGH SCORE 2
       - HIGH SCORE 3
       - HIGH SCORE 4
+
+timers:
+  scotch_fade_timer:
+    start_value: 0
+    end_value: 6
+    direction: up
+    tick_interval: 1s
+    control_events:
+      - event: slide_high_score_award_active
+        action: restart
+      - event: slide_high_score_award_removed
+        action: stop
+
+sound_player:
+  slide_high_score_award_active:
+    scotch:
+      action: play
+      bus: music
+  timer_scotch_fade_timer_complete:
+    scotch:
+      action: stop
+      bus: music
+      fade_out: 1.0
+  slide_high_score_award_removed:
+    scotch:
+      action: stop
+      bus: music
+  slide_high_score_active:
+    imnotbad:
+      action: play
+      bus: music
+  slide_high_score_removed:
+    imnotbad:
+      action: stop
+      bus: music
+      fade_out: 1.5

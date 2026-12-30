@@ -1,14 +1,9 @@
 #config_version=6
-# ------------------------------------------------------------------
-# Config — the file MPF loads first. It doesn't define anything on its
-# own: every real section of this machine lives in its own file below,
-# pulled in relative to this config/ folder, in the order listed.
-# ------------------------------------------------------------------
 config:
  # - autofire_coils.yaml
-  - ball_devices.yaml
-  - config_coils.yaml
-  - config_switches.yaml
+ # - ball_devices.yaml
+ # - config_coils.yaml
+ # - config_switches.yaml
   - credits.yaml
  # - flippers.yaml
   - game.yaml
@@ -20,10 +15,13 @@ config:
   - settings.yaml
  # - tilt.yaml
 
+
 modes:
   - attract
-  - base
-  - hurryup
+ # - base
+ # - hurryup
+ # - skillshot
+ # - weasel_mode
 
 playfields:
   playfield:
@@ -37,3 +35,37 @@ virtual_platform_start_active_switches:
   - s_trough_4
   - s_trough_5
   - s_trough_6
+  
+queue_relay_player:
+  ball_ending{current_player.ball == 3}:
+    post: play_thatsallfolks_video
+    wait_for: start_bonus_after_video
+
+slide_player:
+  play_thatsallfolks_video:
+    thatsallfolks:
+      priority: 600
+  start_bonus_after_video:
+    thatsallfolks:
+      action: remove
+
+#flippers:
+#  left_flipper:
+#    main_coil: c_flipper_left_main
+#    hold_coil: c_flipper_left_hold # (if using dual-wound)
+#    activation_switch: s_flipper_left
+#    enable_events: ball_started, enable_flippers
+#    disable_events: ball_will_end, service_mode_entered, disable_flippers
+#  right_flipper:
+#    main_coil: c_flipper_right_main
+#    hold_coil: c_flipper_right_hold # (if using dual-wound)
+#    activation_switch: s_flipper_right
+#    enable_events: ball_started, enable_flippers
+#    disable_events: ball_will_end, service_mode_entered, disable_flippers
+
+ball_devices:
+  bd_trough:
+    tags: trough, home, drain
+    mechanical_eject: true
+    ball_capacity: 6
+    eject_timeouts: 100ms

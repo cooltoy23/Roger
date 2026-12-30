@@ -2,13 +2,27 @@
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_nlvwg"]
 [ext_resource type="Script" uid="uid://dpe3dq8axt3g7" path="res://addons/mpf-gmc/classes/mpf_carousel.gd" id="2_lf7qv"]
-[ext_resource type="VideoStream" uid="uid://kq2kja2st6xj" path="res://office.ogv" id="3_hhnfk"]
+[ext_resource type="VideoStream" uid="uid://kq2kja2st6xj" path="res://videos/office.ogv" id="3_hhnfk"]
 [ext_resource type="Script" uid="uid://bov7mrgxslshq" path="res://addons/mpf-gmc/classes/mpf_video_player.gd" id="3_ktmna"]
 [ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="6_3u3m3"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="7_1vn80"]
-[ext_resource type="VideoStream" uid="uid://5ngwsjlm23ul" path="res://attract1.ogv" id="7_h0ope"]
-[ext_resource type="VideoStream" uid="uid://bpyj5e636iwqg" path="res://toonstreet.ogv" id="7_vr35g"]
-[ext_resource type="VideoStream" uid="uid://bi4ri7y6coc78" path="res://attract2.ogv" id="8_vr35g"]
+[ext_resource type="VideoStream" uid="uid://5ngwsjlm23ul" path="res://videos/attract1.ogv" id="7_h0ope"]
+[ext_resource type="VideoStream" uid="uid://bpyj5e636iwqg" path="res://videos/toonstreet.ogv" id="7_vr35g"]
+[ext_resource type="VideoStream" uid="uid://bi4ri7y6coc78" path="res://videos/attract2.ogv" id="8_vr35g"]
+[ext_resource type="Texture2D" uid="uid://3exfmupci5y3" path="res://images/toonstreetbackdrop.jpg" id="10_vr35g"]
+[ext_resource type="Shader" uid="uid://cfirm7mevk6bi" path="res://slides/squiggle.gdshader" id="11_bo6y5"]
+[ext_resource type="FastNoiseLite" uid="uid://cid4sk7bdvvll" path="res://squiggle_noise.tres" id="12_bvyxe"]
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_3q6th"]
+seamless = true
+noise = ExtResource("12_bvyxe")
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_j3pel"]
+shader = ExtResource("11_bo6y5")
+shader_parameter/scale = Vector2(1, 1)
+shader_parameter/strength = 0.12
+shader_parameter/fps = 4.0
+shader_parameter/noise = SubResource("NoiseTexture2D_3q6th")
 
 [node name="Attract" type="Control" unique_id=1342417636]
 layout_mode = 3
@@ -89,3 +103,259 @@ expand = true
 script = ExtResource("3_ktmna")
 events_when_stopped = "attract_video_finished"
 metadata/_custom_type_script = "uid://bov7mrgxslshq"
+
+[node name="high_scores" type="Control" parent="MPFCarousel" unique_id=997516584]
+anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+
+[node name="Sprite2D" type="Sprite2D" parent="MPFCarousel/high_scores" unique_id=1435395902]
+position = Vector2(960, 538)
+scale = Vector2(1.7703704, 1.8474576)
+texture = ExtResource("10_vr35g")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MPFCarousel/high_scores" unique_id=1755282992]
+layout_mode = 0
+offset_left = 200.0
+offset_top = 120.0
+offset_right = 1720.0
+offset_bottom = 960.0
+theme_override_constants/separation = 35
+alignment = 1
+
+[node name="Row1" type="HBoxContainer" parent="MPFCarousel/high_scores/VBoxContainer" unique_id=1427438802]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row1" unique_id=404154018]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "GRAND CHAMPION"
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score1_label"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Name" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row1" unique_id=618810607]
+material = SubResource("ShaderMaterial_j3pel")
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "AAA"
+horizontal_alignment = 1
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score1_name"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Score" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row1" unique_id=1193197160]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "0"
+horizontal_alignment = 2
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score1_value"
+comma_separate = true
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Row2" type="HBoxContainer" parent="MPFCarousel/high_scores/VBoxContainer" unique_id=1922812499]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row2" unique_id=1131012208]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "HIGH SCORE 1"
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score2_label"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Name" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row2" unique_id=844565419]
+material = SubResource("ShaderMaterial_j3pel")
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "BBB"
+horizontal_alignment = 1
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score2_name"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Score" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row2" unique_id=896490256]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "0"
+horizontal_alignment = 2
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score2_value"
+comma_separate = true
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Row3" type="HBoxContainer" parent="MPFCarousel/high_scores/VBoxContainer" unique_id=460679341]
+layout_mode = 2
+alignment = 1
+
+[node name="Label" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row3" unique_id=1466204000]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "HIGH SCORE 2"
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score3_label"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Name" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row3" unique_id=1950703263]
+material = SubResource("ShaderMaterial_j3pel")
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "CCC"
+horizontal_alignment = 1
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score3_name"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+
+[node name="Score" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row3" unique_id=770379770]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "0"
+horizontal_alignment = 2
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score3_value"
+comma_separate = true
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+[node name="Row4" type="HBoxContainer" parent="MPFCarousel/high_scores/VBoxContainer" unique_id=1424948506]
+layout_mode = 2
+alignment = 1
+[node name="Label" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row4" unique_id=972673571]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "HIGH SCORE 3"
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score4_label"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+[node name="Name" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row4" unique_id=2042902035]
+material = SubResource("ShaderMaterial_j3pel")
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "DDD"
+horizontal_alignment = 1
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score4_name"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+[node name="Score" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row4" unique_id=109120798]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "0"
+horizontal_alignment = 2
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score4_value"
+comma_separate = true
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+[node name="Row5" type="HBoxContainer" parent="MPFCarousel/high_scores/VBoxContainer" unique_id=1586037328]
+layout_mode = 2
+alignment = 1
+[node name="Label" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row5" unique_id=992101194]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "HIGH SCORE 4"
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score5_label"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+[node name="Name" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row5" unique_id=175208496]
+material = SubResource("ShaderMaterial_j3pel")
+custom_minimum_size = Vector2(250, 0)
+layout_mode = 2
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "EEE"
+horizontal_alignment = 1
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score5_name"
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"
+[node name="Score" type="Label" parent="MPFCarousel/high_scores/VBoxContainer/Row5" unique_id=855114067]
+material = SubResource("ShaderMaterial_j3pel")
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_colors/font_outline_color = Color(0, 0, 0, 1)
+theme_override_constants/outline_size = 25
+theme_override_fonts/font = ExtResource("6_3u3m3")
+theme_override_font_sizes/font_size = 85
+text = "0"
+horizontal_alignment = 2
+script = ExtResource("7_1vn80")
+variable_type = 2
+variable_name = "score5_value"
+comma_separate = true
+metadata/_custom_type_script = "uid://bfvhmv2eirpua"

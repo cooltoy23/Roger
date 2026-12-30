@@ -13,9 +13,13 @@ ball_devices:
     eject_coil: c_trough_eject
     eject_targets: bd_plunger
     debug: true
+  bd_vuk:
+    ball_switches: s_vuk
+    eject_coil: c_vuk_eject
+    eject_timeouts: 3s
   bd_plunger:
     tags: shooter, default_source_device
     ball_switches: s_shooter_lane
-    mechanical_eject: true 
+    mechanical_eject: true
     eject_coil: c_auto_plunger
     eject_targets: playfield

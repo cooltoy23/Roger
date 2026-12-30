@@ -11,16 +11,14 @@
 # ------------------------------------------------------------------
 flippers:
   left_flipper:
-    main_coil: c_left_flipper_main
-    hold_coil: c_left_flipper_hold
-    activation_switch: s_left_flipper
-    disable_events: ball_will_end, service_mode_entered, tilt
-    eos_switch: s_left_flipper_eos
-    use_eos: true
+    main_coil: c_flipper_left_main
+    hold_coil: c_flipper_left_hold
+    activation_switch: s_flipper_left
+    enable_events: ball_started, enable_flippers
+    disable_events: ball_will_end, service_mode_entered, disable_flippers
   right_flipper:
-    main_coil: c_right_flipper_main
-    hold_coil: c_right_flipper_hold
-    activation_switch: s_right_flipper
-    disable_events: ball_will_end, service_mode_entered, tilt
-    eos_switch: s_right_flipper_eos
-    use_eos: true
+    main_coil: c_flipper_right_main
+    hold_coil: c_flipper_right_hold
+    activation_switch: s_flipper_right
+    enable_events: ball_started, enable_flippers
+    disable_events: ball_will_end, service_mode_entered, disable_flippers

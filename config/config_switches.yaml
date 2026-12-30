@@ -1,15 +1,6 @@
 #config_version=6
 
 switches:
-  s_start_button:
-    number:
-    tags: start
-  s_flipper_left:
-    number:
-    tags: left_flipper
-  s_flipper_right:
-    number:
-    tags: right_flipper
   s_trough_1:
     number:
   s_trough_2:
@@ -52,6 +43,12 @@ switches:
     number:
   s_horseshoe:
     number:
-  
-
-
+  s_vuk:
+    number:
+    tags: vuk
+  s_flipper_left_eos:
+    number:
+    # type: NC   # <-- Uncomment if your EOS switches are Normally Closed
+  s_flipper_right_eos:
+    number:
+    # type: NC   # <-- Uncomment if your EOS switches are Normally Closed

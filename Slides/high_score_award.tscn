@@ -1,13 +1,56 @@
 [gd_scene format=3 uid="uid://bobokei2p2fqj"]
 
 [ext_resource type="Script" uid="uid://dru3usokwlhd3" path="res://addons/mpf-gmc/classes/mpf_slide.gd" id="1_8uavx"]
-[ext_resource type="Texture2D" uid="uid://ut13rik86tq1" path="res://toontownbackground.jpg" id="2_06a0i"]
+[ext_resource type="Texture2D" uid="uid://ut13rik86tq1" path="res://images/toontownbackground.jpg" id="2_06a0i"]
 [ext_resource type="Script" uid="uid://bfvhmv2eirpua" path="res://addons/mpf-gmc/classes/mpf_variable.gd" id="2_8uavx"]
 [ext_resource type="FontFile" uid="uid://pvwwuk367p0p" path="res://BlitzCondensed W03 Xbold.ttf" id="3_a6s67"]
+[ext_resource type="Shader" uid="uid://bskcgrdp7btbj" path="res://smoke.gdshader" id="3_s07w8"]
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_1"]
+noise_type = 3
+seed = 1
+frequency = 0.015
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_1"]
+width = 320
+height = 180
+noise = SubResource("FastNoiseLite_1")
+seamless = true
+seamless_blend_skirt = 1.0
+
+[sub_resource type="FastNoiseLite" id="FastNoiseLite_2"]
+noise_type = 3
+seed = 2
+frequency = 0.02
+
+[sub_resource type="NoiseTexture2D" id="NoiseTexture2D_2"]
+width = 320
+height = 180
+noise = SubResource("FastNoiseLite_2")
+seamless = true
+seamless_blend_skirt = 1.0
+
+[sub_resource type="ShaderMaterial" id="ShaderMaterial_6coev"]
+shader = ExtResource("3_s07w8")
+shader_parameter/camera_position = Vector2(0, 0)
+shader_parameter/camera_offset = Vector2(0, 0)
+shader_parameter/camera_position_speed = 0.025
+shader_parameter/camera_offset_speed = 0.025
+shader_parameter/noise_texture_1 = SubResource("NoiseTexture2D_1")
+shader_parameter/noise_texture_2 = SubResource("NoiseTexture2D_2")
+shader_parameter/noise_blend = 0.5
+shader_parameter/noise_speed_1 = 0.25
+shader_parameter/noise_speed_2 = 0.25
+shader_parameter/noise_dir_1 = Vector2(1, 0.5)
+shader_parameter/noise_dir_2 = Vector2(1, -0.5)
+shader_parameter/smoke_color = Color(0.85, 0.85, 0.9, 1)
+shader_parameter/density = 0.45
 
 [node name="HighScoreAward" type="Control" unique_id=1375505190]
 layout_mode = 3
 anchors_preset = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
 script = ExtResource("1_8uavx")
 
 [node name="Sprite2D" type="Sprite2D" parent="." unique_id=1440345448]
@@ -15,44 +58,60 @@ position = Vector2(959, 541.625)
 scale = Vector2(0.6615917, 0.65390396)
 texture = ExtResource("2_06a0i")
 
+[node name="SmokeOverlay" type="ColorRect" parent="." unique_id=1325385863]
+material = SubResource("ShaderMaterial_6coev")
+custom_minimum_size = Vector2(1920, 1080)
+layout_mode = 0
+offset_right = 1920.0
+offset_bottom = 1080.0
+
 [node name="MPFVariable - Award" type="Label" parent="." unique_id=1825665637]
 layout_mode = 0
-offset_left = 236.0
-offset_top = -11.0
-offset_right = 941.0
-offset_bottom = 194.0
+offset_left = 312.0
+offset_top = 320.0
+offset_right = 1675.0
+offset_bottom = 552.0
+theme_override_constants/shadow_offset_y = 20
+theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_a6s67")
 theme_override_font_sizes/font_size = 150
 text = "HIGH SCORE AWARD!"
 horizontal_alignment = 1
+vertical_alignment = 1
 script = ExtResource("2_8uavx")
 variable_type = 1
 variable_name = "award"
 
 [node name="MPFVariable - Player Name" type="Label" parent="." unique_id=1801681059]
 layout_mode = 0
-offset_left = 236.0
-offset_top = 187.0
-offset_right = 941.0
-offset_bottom = 392.0
+offset_left = 312.0
+offset_top = 518.0
+offset_right = 1017.0
+offset_bottom = 750.0
+theme_override_constants/shadow_offset_y = 20
+theme_override_constants/outline_size = 20
 theme_override_fonts/font = ExtResource("3_a6s67")
 theme_override_font_sizes/font_size = 150
 text = "NO1"
 horizontal_alignment = 1
+vertical_alignment = 1
 script = ExtResource("2_8uavx")
 variable_type = 1
 variable_name = "player_name"
 
 [node name="MPFVariable - Value" type="Label" parent="." unique_id=1139201604]
 layout_mode = 0
-offset_left = 797.0
-offset_top = 178.0
-offset_right = 1502.0
-offset_bottom = 410.0
+offset_left = 873.0
+offset_top = 509.0
+offset_right = 1578.0
+offset_bottom = 741.0
+theme_override_constants/outline_size = 20
+theme_override_constants/shadow_outline_size = 10
 theme_override_fonts/font = ExtResource("3_a6s67")
 theme_override_font_sizes/font_size = 150
 text = "1,000,000"
 horizontal_alignment = 1
+vertical_alignment = 1
 script = ExtResource("2_8uavx")
 variable_type = 1
 variable_name = "value"

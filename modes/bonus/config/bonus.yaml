@@ -10,7 +10,7 @@ mode:
   priority: 500
 
 mode_settings:
-  display_delay_ms: 4800
+  display_delay_ms: 3000
   hurry_up_delay_ms: 500
   bonus_entries:
     - entry: total_all
